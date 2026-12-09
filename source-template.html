@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Package 2026 — Dapoer Djoeang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6F2EA; --paper:#FFFDF8; --sage:#8C9884; --sage-dark:#55614F; --sage-soft:#E4E8DE;
+    --ink:#262B23; --muted:#686D62; --line:#DAD5C9; --gold:#F2C200; --clay:#B5523B;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--cream);color:var(--ink);font-family:'Montserrat',sans-serif;font-size:16px;line-height:1.6}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:1200px;max-width:calc(100% - 48px);margin:0 auto}
+  .serif{font-family:'Playfair Display',serif}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--sage-dark)}
+  h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.15;color:var(--ink)}
+  h2{font-size:44px}
+  .lead{font-size:17px;color:var(--muted);max-width:620px}
+  .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 28px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.5px}
+  .btn-primary{background:var(--sage-dark);color:#fff}
+  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-light{background:#fff;color:var(--ink)}
+  .btn svg{width:18px;height:18px}
+  section{padding:112px 0}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+  .head .eyebrow{margin-bottom:16px}
+
+  /* NAV */
+  .nav{background:var(--paper);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand .logo{width:52px;height:52px}
+  .brand .logo img{object-fit:contain}
+  .brand b{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;display:block;line-height:1}
+  .brand small{font-size:11px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
+  .menu{display:flex;gap:36px;font-size:14px;font-weight:500}
+  .nav .btn{height:44px;padding:0 22px;font-size:13px}
+
+  /* HERO */
+  .hero{padding:80px 0 96px;background:var(--paper)}
+  .hero .wrap{display:grid;grid-template-columns:1fr 560px;gap:64px;align-items:center}
+  .hero h1{font-size:68px;font-weight:600;margin:20px 0 24px;letter-spacing:-.5px}
+  .hero h1 em{font-style:italic;color:var(--sage-dark);font-weight:400}
+  .hero .lead{margin-bottom:36px}
+  .hero .ctas{display:flex;gap:14px;margin-bottom:56px}
+  .stats{display:flex;gap:44px;padding-top:32px;border-top:1px solid var(--line)}
+  .stats b{display:block;font-family:'Playfair Display',serif;font-size:34px;font-weight:600;line-height:1.1}
+  .stats span{font-size:13px;color:var(--muted)}
+  .collage{position:relative;height:640px}
+  .collage .c1{position:absolute;left:0;top:0;width:360px;height:520px;border-radius:200px 200px 16px 16px;overflow:hidden}
+  .collage .c2{position:absolute;right:0;top:64px;width:220px;height:300px;border-radius:16px;overflow:hidden;border:8px solid var(--paper)}
+  .collage .c3{position:absolute;right:24px;bottom:0;width:300px;height:220px;border-radius:16px;overflow:hidden;border:8px solid var(--paper)}
+  .collage .flower{position:absolute;left:-44px;bottom:40px;width:120px;height:120px}
+  .collage .flower img{object-fit:contain}
+  .badge{position:absolute;left:250px;bottom:70px;background:var(--gold);color:var(--ink);width:120px;height:120px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;line-height:1.3;border:6px solid var(--paper)}
+  .badge b{font-family:'Playfair Display',serif;font-size:30px;letter-spacing:0;text-transform:none;line-height:1}
+
+  /* ALL-IN-ONE */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:32px}
+  .svc .ic{width:52px;height:52px;border-radius:14px;background:var(--sage-soft);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+  .svc .ic svg{width:26px;height:26px;stroke:var(--sage-dark)}
+  .svc h3{font-size:23px;margin-bottom:10px}
+  .svc p{font-size:14px;color:var(--muted)}
+
+  /* PACKAGES */
+  .pk{background:var(--sage-soft)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+  .card{background:var(--paper);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+  .card .ph{height:220px;position:relative}
+  .card .tag{position:absolute;top:16px;left:16px;background:var(--paper);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+  .card.feat{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .card.feat h3,.card.feat .now{color:#fff}
+  .card.feat .tag{background:var(--gold)}
+  .card .body{padding:28px 28px 32px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:28px}
+  .card .pax{font-size:13px;color:var(--muted);margin:4px 0 20px}
+  .card.feat .pax,.card.feat li{color:#C9CEC3}
+  .tiers{display:flex;gap:12px;margin-bottom:22px}
+  .tier{flex:1;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .card.feat .tier{border-color:#454B40}
+  .tier small{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--sage-dark)}
+  .card.feat .tier small{color:var(--gold)}
+  .was{font-size:12px;color:var(--muted);text-decoration:line-through;margin-top:4px}
+  .now{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;line-height:1.2}
+  .now i{font-style:normal;font-family:'Montserrat';font-size:11px;font-weight:600;color:var(--clay);margin-left:4px}
+  .card.feat .now i{color:var(--gold)}
+  .card ul{list-style:none;font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:10px;margin-bottom:28px;flex:1}
+  .card li{display:flex;gap:10px}
+  .card li:before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--sage);margin-top:9px}
+  .card.feat li:before{background:var(--gold)}
+  .card .btn{justify-content:center;width:100%}
+  .card.feat .btn{background:#fff;color:var(--ink)}
+  .lamaran{margin-top:24px;background:var(--paper);border-radius:24px;display:grid;grid-template-columns:300px 1fr auto;gap:40px;align-items:center;overflow:hidden;border:1px solid var(--line)}
+  .lamaran .ph{height:200px}
+  .lamaran h3{font-size:28px;margin:8px 0 8px}
+  .lamaran p{font-size:14px;color:var(--muted)}
+  .lamaran .price{padding-right:40px;text-align:right}
+  .lamaran .price small{font-size:12px;color:var(--muted)}
+  .lamaran .price b{display:block;font-family:'Playfair Display',serif;font-size:34px;margin-bottom:12px}
+
+  /* VENUE */
+  .venues{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .venue{background:var(--paper);border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+  .venue .ph{height:300px}
+  .venue .body{padding:32px}
+  .venue h3{font-size:30px;margin:6px 0 4px}
+  .venue .addr{font-size:14px;color:var(--muted);margin-bottom:24px}
+  .vrow{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:14px}
+  .vrow b{font-weight:600}
+  .venue .foot{display:flex;justify-content:space-between;align-items:center;margin-top:24px}
+  .venue .foot span{font-size:13px;color:var(--muted)}
+  .venue .foot a{font-weight:600;font-size:14px;color:var(--sage-dark);display:flex;gap:8px;align-items:center}
+  .slots{margin-top:24px;display:flex;gap:16px;justify-content:center;font-size:14px;color:var(--muted)}
+  .slots b{color:var(--ink)}
+  .chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 20px}
+
+  /* GALLERY */
+  .gal{background:var(--paper)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:260px 260px;gap:16px}
+  .grid div{border-radius:16px;overflow:hidden}
+  .grid .tall{grid-row:span 2}
+  .grid .wide{grid-column:span 2}
+
+  /* MENU */
+  .menu-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .plist{display:flex;flex-direction:column;gap:16px;margin-top:40px}
+  .pitem{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 28px;display:flex;justify-content:space-between;gap:24px}
+  .pitem h4{font-family:'Playfair Display',serif;font-size:21px;font-weight:600;margin-bottom:6px}
+  .pitem p{font-size:13px;color:var(--muted)}
+  .pitem .add{font-size:13px;font-weight:600;color:var(--sage-dark);white-space:nowrap}
+  .stall{background:var(--sage-dark);color:#fff;border-radius:24px;padding:44px}
+  .stall h3{color:#fff;font-size:30px;margin:10px 0 10px}
+  .stall .eyebrow{color:var(--gold)}
+  .stall p{font-size:14px;color:#D5DACF;margin-bottom:28px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chips span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font-size:13px}
+
+  /* TERMS */
+  .terms{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .term{border-top:2px solid var(--ink);padding-top:24px}
+  .term b{font-family:'Playfair Display',serif;font-size:36px;font-weight:600;display:block;line-height:1.1;margin-bottom:10px}
+  .term p{font-size:14px;color:var(--muted)}
+  .note{margin-top:40px;font-size:13px;color:var(--muted)}
+
+  /* CTA */
+  .cta{padding:0 0 112px}
+  .cta-box{position:relative;border-radius:32px;overflow:hidden;height:440px;display:flex;align-items:center}
+  .cta-box .bg{position:absolute;inset:0}
+  .cta-box .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,31,23,.88) 0%,rgba(26,31,23,.6) 55%,rgba(26,31,23,.1) 100%)}
+  .cta-box .in{position:relative;padding:0 72px;color:#fff;max-width:720px}
+  .cta-box .eyebrow{color:var(--gold)}
+  .cta-box h2{color:#fff;font-size:48px;margin:16px 0 16px}
+  .cta-box p{color:#E3E6DE;margin-bottom:32px}
+  .cta-box .ctas{display:flex;gap:14px}
+  .cta-box .btn-ghost{border-color:#fff;color:#fff}
+
+  /* FOOTER */
+  footer{background:var(--ink);color:#C9CEC3;padding:72px 0 32px}
+  footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid #3B4136}
+  footer .brand b{color:#fff}
+  footer .brand small{color:#9CA394}
+  footer p{font-size:14px;margin-top:20px;max-width:300px}
+  footer h5{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#fff;margin-bottom:18px;font-weight:600}
+  footer li{list-style:none;font-size:14px;margin-bottom:10px}
+  footer .bot{display:flex;justify-content:space-between;padding-top:28px;font-size:13px;color:#8E9587}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <div class="logo"><img src="{{logo}}" alt="Logo Dapoer Djoeang"></div>
+      <div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div>
+    </a>
+    <nav class="menu">
+      <a href="#paket">Paket Wedding</a>
+      <a href="#venue">Venue</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#menu">Menu</a>
+      <a href="#ketentuan">Ketentuan</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/6281918181814">Cek Tanggal Tersedia</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Wedding Package 2026</div>
+      <h1>Merayakan cinta dalam <em>balutan tradisi</em></h1>
+      <p class="lead">Akad dan resepsi di pendopo bernuansa Jawa, lengkap dengan catering, dekorasi, MUA &amp; busana, dokumentasi, hingga MC dan hiburan. Satu tempat, satu tim, satu harga.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://wa.me/6281918181814"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Konsultasi via WhatsApp</a>
+        <a class="btn btn-ghost" href="#paket">Lihat Paket</a>
+      </div>
+      <div class="stats">
+        <div><b>100+</b><span>Pasangan telah menikah</span></div>
+        <div><b>50–400</b><span>Kapasitas tamu (pax)</span></div>
+        <div><b>2</b><span>Cabang di Depok</span></div>
+      </div>
+    </div>
+    <div class="collage">
+      <div class="c1"><img src="{{p5-007}}" alt="Pengantin di venue Dapoer Djoeang"></div>
+      <div class="c2"><img src="{{p1-008}}" alt="Pasangan di pelaminan"></div>
+      <div class="c3"><img src="{{p5-009}}" alt="Pengantin di balik tirai"></div>
+      <div class="flower"><img src="{{flower}}" alt=""></div>
+      <div class="badge">Hemat<b>11jt</b>paket lengkap</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Semua dalam satu paket</div>
+        <h2>Tak perlu repot cari<br>vendor satu per satu</h2>
+      </div>
+      <p class="lead">Setiap paket all-inclusive sudah mengurus kebutuhan utama hari pernikahan Anda, dikoordinasikan oleh tim kami dari persiapan sampai acara selesai.</p>
+    </div>
+    <div class="services">
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></div><h3>Venue Pendopo</h3><p>Pendopo kayu bergaya Jawa di Sukmajaya dan Margonda. Area penuh disewa privat untuk acara 200 pax ke atas.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0zM12 3v4M8 5v2M16 5v2"/></svg></div><h3>Catering Prasmanan</h3><p>Masakan rumahan khas Dapoer Djoeang, dari ayam goreng lengkuas sampai udang bakar Jimbaran, plus pilihan stall.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12c-3 0-5-2-5-5 3 0 5 2 5 5zM12 12c3 0 5-2 5-5-3 0-5 2-5 5zM12 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></div><h3>Dekorasi</h3><p>Backdrop bunga, meja akad, sofa pengantin, welcome sign cermin, gate, hingga aisle peacock. Warna dan tema bisa request.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></div><h3>MUA &amp; Busana</h3><p>Make up akad dan resepsi dengan brand high-end, busana pengantin, busana orang tua, hijab do, hingga melati.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg></div><h3>Dokumentasi</h3><p>Fotografer dan videografer, album kolase, cetak foto berbingkai, teaser 1 menit, plus sesi prewedding di Alé Photo Studio.</p></div>
+      <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>MC, Hiburan &amp; WO</h3><p>MC akad dan resepsi, organ tunggal, saxophone, vokalis, sound system, dan wedding organizer yang mengatur jalannya acara.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pk" id="paket">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Paket Wedding 2026</div>
+        <h2>Pilih paket sesuai<br>rencana hari bahagia</h2>
+      </div>
+      <p class="lead">Harga nett sudah termasuk pajak. Tambah tamu cukup Rp80.000/pax (menu A) atau Rp110.000/pax (menu B).</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ph"><img src="{{p5-003}}" alt="Prosesi akad nikah"><span class="tag">3 jam acara</span></div>
+        <div class="body">
+          <h3>Akad Only</h3>
+          <div class="pax">Termasuk 50 pax · kapasitas hingga 400 pax</div>
+          <div class="tiers">
+            <div class="tier"><small>Basic</small><div class="was">Rp25.500.000</div><div class="now">Rp18,5jt<i>NETT</i></div></div>
+            <div class="tier"><small>Premium</small><div class="was">Rp30.800.000</div><div class="now">Rp23,8jt<i>NETT</i></div></div>
+          </div>
+          <ul>
+            <li>Prasmanan A atau B untuk 50 pax</li>
+            <li>Dekorasi akad: backdrop, meja akad, standing flower</li>
+            <li>MUA &amp; sepasang baju akad</li>
+            <li>Fotografer, videografer &amp; album kolase</li>
+            <li>MC akad &amp; sound system</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/6281918181814">Tanya Paket Akad</a>
+        </div>
+      </div>
+      <div class="card feat">
+        <div class="ph"><img src="{{p5-005}}" alt="Dekorasi akad dan resepsi di pendopo"><span class="tag">Paling lengkap</span></div>
+        <div class="body">
+          <h3>Akad &amp; Resepsi</h3>
+          <div class="pax">Termasuk 100 pax · 5 jam acara</div>
+          <div class="tiers">
+            <div class="tier"><small>All-inclusive</small><div class="was">Rp48.600.000</div><div class="now">Rp37,6jt<i>NETT</i></div></div>
+          </div>
+          <ul>
+            <li>Prasmanan A untuk 100 pax</li>
+            <li>Dekorasi lengkap: backdrop mix-flowers 4m, gate, aisle</li>
+            <li>MUA akad &amp; resepsi + busana orang tua &amp; pagar ayu</li>
+            <li>Video cinematic, 2 fotografer, kanvas 40×60</li>
+            <li>MC, organ tunggal, saxophone, vokalis &amp; WO 3 orang</li>
+          </ul>
+          <a class="btn btn-light" href="https://wa.me/6281918181814">Booking Paket Lengkap</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="{{p6-008}}" alt="Dekorasi aisle resepsi"><span class="tag">3 jam acara</span></div>
+        <div class="body">
+          <h3>Resepsi Only</h3>
+          <div class="pax">Termasuk 50 pax · kapasitas hingga 400 pax</div>
+          <div class="tiers">
+            <div class="tier"><small>Basic</small><div class="was">Rp26.500.000</div><div class="now">Rp17,6jt<i>NETT</i></div></div>
+            <div class="tier"><small>Premium</small><div class="was">Rp36.800.000</div><div class="now">Rp28,5jt<i>NETT</i></div></div>
+          </div>
+          <ul>
+            <li>Prasmanan A atau B untuk 50 pax</li>
+            <li>Dekorasi resepsi &amp; 1 set sofa pengantin</li>
+            <li>MUA &amp; sepasang baju resepsi</li>
+            <li>Fotografer, videografer &amp; album kolase</li>
+            <li>MC, organ tunggal, vokalis &amp; sound system</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/6281918181814">Tanya Paket Resepsi</a>
+        </div>
+      </div>
+    </div>
+    <div class="lamaran">
+      <div class="ph"><img src="{{p1-005}}" alt="Pasangan di acara lamaran"></div>
+      <div>
+        <div class="eyebrow">Engagement Package</div>
+        <h3>Paket Lamaran 30 &amp; 50 pax</h3>
+        <p>Prasmanan, dekorasi lamaran, ring box, lighting dan sound system. Paket premium sudah termasuk fotografer dan foto prewedding.</p>
+      </div>
+      <div class="price"><small>Mulai dari</small><b>Rp6jt nett</b><a class="btn btn-primary" href="https://wa.me/6281918181814">Lihat Paket Lamaran</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="venue">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Venue favorit untuk hari istimewa</div>
+        <h2>Dua pendopo di Depok</h2>
+      </div>
+      <p class="lead">Butuh venue saja? Sewa pendopo 5 jam juga tersedia, sudah termasuk pajak. Mohon konfirmasi ketersediaan jadwal terlebih dahulu.</p>
+    </div>
+    <div class="venues">
+      <div class="venue">
+        <div class="ph"><img src="{{p6-002}}" alt="Pendopo Dapoer Djoeang"></div>
+        <div class="body">
+          <div class="eyebrow">Cabang</div>
+          <h3>Sukmajaya</h3>
+          <div class="addr">Jl. Raya Bogor KM 34, Sukmajaya, Depok</div>
+          <div class="vrow"><span>Hingga 150 pax · open public</span><b>Rp3.000.000</b></div>
+          <div class="vrow"><span>151–400 pax · private</span><b>Rp7.000.000</b></div>
+          <div class="foot"><span>0823-1134-0262</span><a href="https://wa.me/6282311340262">Chat cabang Sukmajaya →</a></div>
+        </div>
+      </div>
+      <div class="venue">
+        <div class="ph"><img src="{{p1-011}}" alt="Gazebo di atas kolam"></div>
+        <div class="body">
+          <div class="eyebrow">Cabang</div>
+          <h3>Margonda</h3>
+          <div class="addr">Jl. Margonda Raya No. 488, Depok</div>
+          <div class="vrow"><span>Hingga 150 pax · open public</span><b>Rp5.000.000</b></div>
+          <div class="vrow"><span>151–400 pax · private</span><b>Rp10.000.000</b></div>
+          <div class="foot"><span>0819-1818-1814</span><a href="https://wa.me/6281918181814">Chat cabang Margonda →</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="slots"><span class="chip">Slot pagi <b>10.00–15.00</b></span><span class="chip">Slot malam <b>16.00–21.00</b></span><span class="chip">Tambahan waktu <b>Rp1jt/jam</b></span></div>
+  </div>
+</section>
+
+<section class="gal" id="galeri">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Galeri</div>
+        <h2>Momen dari 100+ pasangan</h2>
+      </div>
+      <a class="btn btn-ghost" href="https://instagram.com/dapoerdjoeang">Lihat di Instagram @dapoerdjoeang</a>
+    </div>
+    <div class="grid">
+      <div class="tall"><img src="{{p6-009}}" alt="Pengantin adat Jawa"></div>
+      <div class="wide"><img src="{{p6-004}}" alt="Pengantin di taman"></div>
+      <div><img src="{{p10-000}}" alt="Dekorasi meja akad"></div>
+      <div><img src="{{p5-006}}" alt="Make up pengantin"></div>
+      <div><img src="{{p1-010}}" alt="Pasangan saat matahari terbenam"></div>
+      <div><img src="{{p6-003}}" alt="Pasangan di depan pendopo"></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-sec" id="menu">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Kuliner</div>
+      <h2>Rasa rumahan untuk para tamu Anda</h2>
+      <div class="plist">
+        <div class="pitem"><div><h4>Prasmanan A</h4><p>Ayam goreng lengkuas, gurame asam manis, capcay, mie goreng, buah potong, ice tea</p></div><span class="add">+80k/pax</span></div>
+        <div class="pitem"><div><h4>Prasmanan B</h4><p>Empal suwir, gurame asam manis, udang bakar Jimbaran, sop kimlo, kentang balado + 1 stall</p></div><span class="add">+110k/pax</span></div>
+        <div class="pitem"><div><h4>Prasmanan C</h4><p>Empal suwir, gurame, bebek goreng matah, sop kimlo, mie goreng, lemon tea + 2 stall</p></div><span class="add">+148k/pax</span></div>
+      </div>
+    </div>
+    <div class="stall">
+      <div class="eyebrow">Menu Stall</div>
+      <h3>Tambah gubukan favorit</h3>
+      <p>Minimum order 100 porsi per item, mulai Rp1,3jt per 100 porsi.</p>
+      <div class="chips">
+        <span>Soto Betawi</span><span>Kambing Guling</span><span>Sate Padang</span><span>Mie Kocok Bandung</span><span>Bakwan Malang</span><span>Pempek Palembang</span><span>Roti Jala Kare</span><span>Zuppa Soup</span><span>Dimsum</span><span>Siomay</span><span>Es Teler</span><span>Es Cendol</span><span>Poffertjes</span><span>Kebab</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ketentuan" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Ketentuan</div>
+        <h2>Booking mudah, jelas di awal</h2>
+      </div>
+    </div>
+    <div class="terms">
+      <div class="term"><b>DP 30%</b><p>Dibayar saat booking tanggal untuk mengamankan jadwal Anda.</p></div>
+      <div class="term"><b>H-7</b><p>Pelunasan 70% paling lambat tujuh hari sebelum acara.</p></div>
+      <div class="term"><b>Rp1jt/jam</b><p>Tambahan waktu di luar 3 jam (akad atau resepsi) atau 5 jam (akad &amp; resepsi).</p></div>
+      <div class="term"><b>Rp300rb</b><p>Charge per vendor luar untuk dekorasi, hiburan, fotografer, MUA atau catering.</p></div>
+    </div>
+    <p class="note">Pembatalan sebelum H-14 dikenakan biaya 30% dari DP; pembatalan kurang dari H-14 membuat DP hangus. Acara 200 pax ke atas menggunakan seluruh area secara privat.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-box">
+      <div class="bg"><img src="{{p5-004}}" alt=""></div>
+      <div class="shade"></div>
+      <div class="in">
+        <div class="eyebrow">Tanggal favorit cepat penuh</div>
+        <h2>Amankan tanggal pernikahan Anda</h2>
+        <p>Ceritakan rencana Anda: tanggal, jumlah tamu dan konsep. Tim kami bantu pilihkan paket yang paling pas.</p>
+        <div class="ctas">
+          <a class="btn btn-light" href="https://wa.me/6282311340262">WA Sukmajaya</a>
+          <a class="btn btn-ghost" href="https://wa.me/6281918181814">WA Margonda</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="{{logo}}" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
+        <p>Merayakan cinta dalam balutan tradisi: venue, catering dan paket pernikahan lengkap di Depok.</p>
+      </div>
+      <div><h5>Sukmajaya</h5><ul><li>Jl. Raya Bogor KM 34</li><li>Sukmajaya, Depok</li><li>0823-1134-0262</li></ul></div>
+      <div><h5>Margonda</h5><ul><li>Jl. Margonda Raya No. 488</li><li>Depok</li><li>0819-1818-1814</li></ul></div>
+      <div><h5>Paket</h5><ul><li>Wedding</li><li>Lamaran</li><li>Sewa Venue</li><li>Catering &amp; Stall</li></ul></div>
+    </div>
+    <div class="bot"><span>© 2026 Dapoer Djoeang</span><span>Instagram @dapoerdjoeang</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
