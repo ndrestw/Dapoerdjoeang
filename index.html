@@ -276,7 +276,91 @@
   .rel a{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;display:block}
   .rel a b{font-family:'Playfair Display',serif;font-size:22px;display:block;margin:8px 0 6px}
   .rel a span{font-size:14px;color:var(--muted)}
-  .rel a i{font-style:normal;font-weight:600;color:var(--sage-dark);font-size:14px}</style>
+  .rel a i{font-style:normal;font-weight:600;color:var(--sage-dark);font-size:14px}
+
+  /* RESPONSIVE: tablet */
+  @media (max-width:1024px){
+    section{padding:80px 0}
+    .cta{padding:0 0 80px}
+    h2{font-size:36px}
+    .head{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:40px}
+    .menu{display:none}
+    .hero{padding:56px 0 72px}
+    .hero .wrap,.hero.sub .wrap{grid-template-columns:1fr;gap:48px}
+    .hero h1{font-size:56px}
+    .collage{height:560px;width:100%;max-width:560px;margin:0 auto}
+    .collage .c1{width:64%;height:82%}
+    .collage .c2{width:39%;height:47%;top:10%}
+    .collage .c3{width:54%;height:36%;right:4%}
+    .collage .flower{left:-16px;width:96px;height:96px}
+    .badge{left:44%;bottom:11%}
+    .hero-img{height:440px;max-width:520px;width:100%}
+    .services{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr;max-width:560px}
+    .cards.two{grid-template-columns:1fr}
+    .lamaran{grid-template-columns:1fr;gap:20px}
+    .lamaran>div:nth-child(2){padding:0 28px}
+    .lamaran .price{text-align:left;padding:0 28px 28px}
+    .venues{grid-template-columns:1fr}
+    .slots{flex-wrap:wrap}
+    .grid{grid-template-columns:repeat(2,1fr);grid-template-rows:none;grid-auto-rows:200px}
+    .grid .wide{grid-column:auto}
+    .grid div:last-child{grid-column:span 2}
+    .menu-sec .wrap{grid-template-columns:1fr;gap:40px}
+    .terms{grid-template-columns:repeat(2,1fr);gap:32px 24px}
+    .rel{grid-template-columns:1fr}
+    .cta-box{height:auto;padding:64px 0}
+    .cta-box .in{padding:0 40px}
+    footer .top{grid-template-columns:1fr 1fr;gap:36px}
+  }
+
+  /* RESPONSIVE: phone */
+  @media (max-width:640px){
+    body{font-size:15px}
+    .wrap{max-width:calc(100% - 32px)}
+    section{padding:64px 0}
+    .cta{padding:0 0 64px}
+    h2{font-size:30px}
+    .lead{font-size:15px}
+    .btn{height:48px;padding:0 20px;font-size:13px}
+    .nav .wrap{height:68px;gap:12px}
+    .brand .logo{width:40px;height:40px}
+    .brand b{font-size:18px}
+    .brand small{display:none}
+    .hide-sm{display:none}
+    .brand{gap:8px}
+    .brand b{white-space:nowrap}
+    .nav .btn{height:40px;padding:0 14px;font-size:12px;white-space:nowrap}
+    .hero{padding:40px 0 56px}
+    .hero h1{font-size:40px;margin:14px 0 18px}
+    .hero .ctas{flex-wrap:wrap;margin-bottom:40px}
+    .stats{gap:24px;flex-wrap:wrap}
+    .stats b{font-size:26px}
+    .collage{height:420px}
+    .badge{width:92px;height:92px;font-size:9px;border-width:4px}
+    .badge b{font-size:22px}
+    .collage .flower{width:72px;height:72px;left:-8px}
+    .hero-img{height:360px}
+    .services{grid-template-columns:1fr}
+    .svc{padding:24px}
+    .card .body{padding:24px}
+    .tiers{flex-wrap:wrap}
+    .venue .body{padding:24px}
+    .venue .ph{height:220px}
+    .venue .foot{flex-direction:column;align-items:flex-start;gap:8px}
+    .vrow{gap:12px}
+    .grid{grid-auto-rows:150px;gap:10px}
+    .pitem{padding:20px;flex-direction:column;gap:8px}
+    .stall{padding:28px}
+    .term b{font-size:28px}
+    .cta-box{padding:48px 0;border-radius:24px}
+    .cta-box .in{padding:0 24px}
+    .cta-box h2{font-size:32px}
+    .cta-box .ctas{flex-wrap:wrap}
+    footer{padding:56px 0 28px}
+    footer .top{grid-template-columns:1fr}
+    footer .bot{flex-direction:column;gap:8px}
+  }</style>
 </head>
 <body>
 
@@ -293,7 +377,7 @@
       <a href="/#menu">Menu</a>
       <a href="/#ketentuan">Ketentuan</a>
     </nav>
-    <a class="btn btn-primary" href="https://wa.me/6281918181814">Cek Tanggal Tersedia</a>
+    <a class="btn btn-primary" href="https://wa.me/6281918181814"><span>Cek Tanggal<span class="hide-sm"> Tersedia</span></span></a>
   </div>
 </header>
 
