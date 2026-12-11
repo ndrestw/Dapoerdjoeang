@@ -29,8 +29,14 @@
   .brand .logo img{object-fit:contain}
   .brand b{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;display:block;line-height:1}
   .brand small{font-size:11px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
-  .menu{display:flex;gap:30px;font-size:14px;font-weight:500}
+  .menu{display:flex;gap:24px;font-size:14px;font-weight:500}
   .menu a:hover{color:var(--sage-dark)}
+  .menu a{white-space:nowrap}
+  @media (max-width:1180px){
+    .nav .wrap{flex-wrap:wrap;height:auto;padding:14px 0 0;row-gap:4px}
+    .menu{order:3;width:100%;overflow-x:auto;gap:22px;padding:10px 0 12px;font-size:13px;scrollbar-width:none}
+    .menu::-webkit-scrollbar{display:none}
+  }
   .nav .btn{height:44px;padding:0 22px;font-size:13px}
 
   /* HERO */
@@ -162,7 +168,7 @@
 
   /* FOOTER */
   footer{background:var(--ink);color:#C9CEC3;padding:72px 0 32px}
-  footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid #3B4136}
+  footer .top{display:grid;grid-template-columns:1.3fr repeat(5,1fr);gap:32px;padding-bottom:48px;border-bottom:1px solid #3B4136}
   footer .brand b{color:#fff}
   footer .brand small{color:#9CA394}
   footer p{font-size:14px;margin-top:20px;max-width:300px}

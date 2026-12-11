@@ -4,7 +4,7 @@ Landing page paket pernikahan Dapoer Djoeang (Sukmajaya & Margonda, Depok).
 
 - `index.html` dan `<halaman>/index.html` — halaman yang tayang di https://dapoerdjoeang.com (GitHub Pages). **Jangan diedit langsung**; dibuat dengan `node build.js`.
 - `source-template.html` — sumber halaman utama. Meta SEO, Open Graph dan schema JSON-LD ada di `<head>` file ini.
-- `pages/` — sumber halaman lain. `pages/paket-lamaran-depok.html` menjadi `/paket-lamaran-depok/`. Saat ini 9 halaman: paket pernikahan, intimate wedding, paket lamaran, venue, cabang Sukmajaya & Margonda, sewa gedung, catering, galeri.
+- `pages/` — sumber halaman lain. `pages/paket-lamaran-depok.html` menjadi `/paket-lamaran-depok/`. Saat ini 13 halaman: harga paket pernikahan, intimate wedding, paket lamaran, venue, cabang Sukmajaya & Margonda, sewa gedung, catering, galeri, tentang kami, testimoni, FAQ, kontak.
 - `partials/` — bagian yang dipakai semua halaman: `style.css`, `head.html`, `header.html` (menu), `footer.html`, `locations.html` (kartu dua cabang), `packages.html` (kartu harga paket), `cta.html`. Ubah di sini sekali, berlaku di semua halaman. Disisipkan dengan `{{> nama}}`.
 - `build.js` — menyisipkan partials, mengganti `{{nama}}` gambar menjadi `/assets/nama.webp`, menambahkan lazy-load, dan memeriksa schema JSON-LD.
 - Halaman baru: buat `pages/<slug>.html`, jalankan `node build.js`, tambahkan URL-nya ke `sitemap.xml`.
