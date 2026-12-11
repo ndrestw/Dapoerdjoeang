@@ -4,8 +4,8 @@ Landing page paket pernikahan Dapoer Djoeang (Sukmajaya & Margonda, Depok).
 
 - `index.html` dan `<halaman>/index.html` — halaman yang tayang di https://dapoerdjoeang.com (GitHub Pages). **Jangan diedit langsung**; dibuat dengan `node build.js`.
 - `source-template.html` — sumber halaman utama. Meta SEO, Open Graph dan schema JSON-LD ada di `<head>` file ini.
-- `pages/` — sumber halaman lain. `pages/paket-lamaran-depok.html` menjadi `/paket-lamaran-depok/`. Saat ini: sewa gedung, paket lamaran, intimate wedding.
-- `partials/` — bagian yang dipakai semua halaman: `style.css`, `head.html`, `header.html`, `footer.html`, `locations.html` (kartu dua cabang), `cta.html`. Ubah di sini sekali, berlaku di semua halaman. Disisipkan dengan `{{> nama}}`.
+- `pages/` — sumber halaman lain. `pages/paket-lamaran-depok.html` menjadi `/paket-lamaran-depok/`. Saat ini 9 halaman: paket pernikahan, intimate wedding, paket lamaran, venue, cabang Sukmajaya & Margonda, sewa gedung, catering, galeri.
+- `partials/` — bagian yang dipakai semua halaman: `style.css`, `head.html`, `header.html` (menu), `footer.html`, `locations.html` (kartu dua cabang), `packages.html` (kartu harga paket), `cta.html`. Ubah di sini sekali, berlaku di semua halaman. Disisipkan dengan `{{> nama}}`.
 - `build.js` — menyisipkan partials, mengganti `{{nama}}` gambar menjadi `/assets/nama.webp`, menambahkan lazy-load, dan memeriksa schema JSON-LD.
 - Halaman baru: buat `pages/<slug>.html`, jalankan `node build.js`, tambahkan URL-nya ke `sitemap.xml`.
 - `assets/` — logo dan foto dari katalog All Inclusive Package 2026. File `.jpg`/`.png` adalah aslinya; `.webp` adalah versi terkompres yang dipakai halaman.
