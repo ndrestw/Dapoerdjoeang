@@ -306,3 +306,11 @@
     .masonry figure{margin-bottom:10px}
     .info b{font-size:21px}
   }
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+  .steps li{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px;counter-increment:s}
+  .steps li::before{content:counter(s);display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--sage-dark);color:#fff;font-size:13px;font-weight:600;align-items:center;justify-content:center;margin-bottom:14px}
+  .steps b{font-family:'Playfair Display',serif;font-size:22px;display:block;margin-bottom:6px}
+  .steps span{font-size:14px;color:var(--muted)}
+  .rel.two{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:1024px){ .steps{grid-template-columns:1fr 1fr} .rel.two{grid-template-columns:1fr} }
+  @media (max-width:640px){ .steps{grid-template-columns:1fr} }
