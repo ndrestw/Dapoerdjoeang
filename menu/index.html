@@ -44,7 +44,23 @@
    "@id": "https://dapoerdjoeang.com/#sukmajaya",
    "parentOrganization": {
     "@id": "https://dapoerdjoeang.com/#org"
-   }
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "10:00",
+     "closes": "21:00"
+    }
+   ]
   },
   {
    "@type": [
@@ -71,7 +87,28 @@
    "@id": "https://dapoerdjoeang.com/#margonda",
    "parentOrganization": {
     "@id": "https://dapoerdjoeang.com/#org"
-   }
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Sunday"
+     ],
+     "opens": "11:00",
+     "closes": "22:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "11:00",
+     "closes": "23:00"
+    }
+   ]
   },
   {
    "@id": "https://dapoerdjoeang.com/menu/#menu",
@@ -806,6 +843,14 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "Jam berapa Dapoer Djoeang buka?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sukmajaya buka setiap hari 10.00–21.00. Margonda buka 11.00–22.00, dan Sabtu sampai 23.00."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Berapa harga makan di Dapoer Djoeang?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -1264,8 +1309,8 @@
       </div>
     </div>
     <div class="info">
-      <div><small>Margonda</small><b>Jl. Margonda Raya No. 488</b><span><a href="https://wa.me/6281918181814?text=Halo%20Dapoer%20Djoeang%20Margonda%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0819-1818-1814</a> · <a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
-      <div><small>Sukmajaya</small><b>Jl. Raya Bogor KM 34</b><span><a href="https://wa.me/6282311340262?text=Halo%20Dapoer%20Djoeang%20Sukmajaya%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0823-1134-0262</a> · <a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
+      <div><small>Margonda</small><b>Jl. Margonda Raya No. 488</b><span>Buka 11.00–22.00, Sabtu sampai 23.00. <a href="https://wa.me/6281918181814?text=Halo%20Dapoer%20Djoeang%20Margonda%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0819-1818-1814</a> · <a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
+      <div><small>Sukmajaya</small><b>Jl. Raya Bogor KM 34</b><span>Buka setiap hari 10.00–21.00. <a href="https://wa.me/6282311340262?text=Halo%20Dapoer%20Djoeang%20Sukmajaya%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0823-1134-0262</a> · <a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
       <div><small>Rombongan</small><b>Bukber &amp; acara</b><span><a href="/tempat-bukber-depok/" style="text-decoration:underline">Bukber di Depok</a> · <a href="/catering-pernikahan-depok/" style="text-decoration:underline">Catering pernikahan</a></span></div>
     </div>
   </div>
@@ -1280,6 +1325,7 @@
       </div>
     </div>
     <div class="faq">
+      <details><summary>Jam berapa Dapoer Djoeang buka?</summary><p>Sukmajaya buka setiap hari 10.00–21.00. Margonda buka 11.00–22.00, dan Sabtu sampai 23.00.</p></details>
       <details><summary>Berapa harga makan di Dapoer Djoeang?</summary><p>Paket nasi lengkap dengan lauk, sayur asem dan es teh mulai Rp35.000. Ayam goreng mulai Rp22.000.</p></details>
       <details><summary>Apakah harga sudah termasuk pajak?</summary><p>Belum. Harga di menu belum termasuk PB1 (pajak restoran).</p></details>
       <details><summary>Apakah menu di Margonda dan Sukmajaya sama?</summary><p>Ya. Menu dan harganya sama di kedua cabang.</p></details>
@@ -1295,8 +1341,8 @@
         <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="/assets/logo.webp" width="400" height="400" loading="lazy" decoding="async" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
         <p>Paket nikah murah di Depok: venue, catering &amp; dekorasi.</p>
       </div>
-      <div><h5><a href="/gedung-pernikahan-sukmajaya/">Lokasi Sukmajaya</a></h5><ul><li>Jl. Raya Bogor KM 34</li><li>Sukmajaya, Depok</li><li>0823-1134-0262</li><li><a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>
-      <div><h5><a href="/gedung-pernikahan-margonda/">Lokasi Margonda</a></h5><ul><li>Jl. Margonda Raya No. 488</li><li>Depok</li><li>0819-1818-1814</li><li><a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>
+      <div><h5><a href="/gedung-pernikahan-sukmajaya/">Lokasi Sukmajaya</a></h5><ul><li>Jl. Raya Bogor KM 34</li><li>Sukmajaya, Depok</li><li>0823-1134-0262</li><li>Buka setiap hari 10.00–21.00</li><li><a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>
+      <div><h5><a href="/gedung-pernikahan-margonda/">Lokasi Margonda</a></h5><ul><li>Jl. Margonda Raya No. 488</li><li>Depok</li><li>0819-1818-1814</li><li>Buka 11.00–22.00, Sabtu sampai 23.00</li><li><a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>
       <div><h5>Paket</h5><ul><li><a href="/">Paket nikah murah</a></li><li><a href="/paket-pernikahan-depok/">Harga paket pernikahan</a></li><li><a href="/paket-wedding-depok/">Paket wedding</a></li><li><a href="/paket-nikah-budget-depok/">Paket sesuai budget</a></li><li><a href="/paket-akad-nikah-depok/">Paket akad nikah</a></li><li><a href="/paket-resepsi-pernikahan-depok/">Paket resepsi</a></li><li><a href="/paket-nikah-100-pax-depok/">Paket 100 pax</a></li><li><a href="/paket-nikah-200-pax-depok/">Paket 200–400 pax</a></li><li><a href="/intimate-wedding-depok/">Venue intimate wedding</a></li><li><a href="/paket-lamaran-depok/">Paket lamaran</a></li></ul></div>
       <div><h5>Venue</h5><ul><li><a href="/venue-pernikahan-depok/">Venue pernikahan</a></li><li><a href="/pendopo-depok/">Pendopo Depok</a></li><li><a href="/venue-wedding-cibubur/">Venue dekat Cibubur</a></li><li><a href="/sewa-gedung-pernikahan-depok/">Sewa gedung</a></li><li><a href="/catering-pernikahan-depok/">Catering</a></li><li><a href="/tempat-bukber-depok/">Bukber Depok</a></li><li><a href="/tempat-halal-bihalal-depok/">Halal bihalal</a></li><li><a href="/galeri/">Galeri</a></li></ul></div>
       <div><h5>Info</h5><ul><li><a href="/menu/">Menu restoran</a></li><li><a href="/tentang-kami/">Tentang kami</a></li><li><a href="/testimoni/">Testimoni</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/kontak/">Kontak</a></li></ul></div>

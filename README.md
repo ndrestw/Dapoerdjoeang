@@ -13,6 +13,7 @@ Landing page paket pernikahan Dapoer Djoeang (Sukmajaya & Margonda, Depok).
 - `robots.txt`, `sitemap.xml` — untuk Google. Perbarui `<lastmod>` di sitemap setiap kali konten berubah.
 - `llms.txt` — ringkasan harga, cabang dan halaman untuk asisten AI. **Ubah juga di sini kalau harga berubah**, begitu pula `offers` di JSON-LD halaman paket.
 - `167910a66cea2009256cb97c8905033e.txt` — kunci IndexNow, untuk memberi tahu Bing saat halaman berubah. Jangan dihapus.
+- Jam buka ada di `partials/footer.html`, `llms.txt`, halaman kontak, menu, bukber dan kedua cabang, serta `openingHoursSpecification` di JSON-LD. Ubah semuanya kalau jamnya berganti.
 - `CNAME` — domain custom untuk GitHub Pages. Jangan dihapus.
 - `preview.jpg` — tangkapan layar satu halaman penuh (lebar 1200px).
 

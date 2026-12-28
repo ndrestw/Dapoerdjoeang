@@ -44,7 +44,23 @@
    "@id": "https://dapoerdjoeang.com/#sukmajaya",
    "parentOrganization": {
     "@id": "https://dapoerdjoeang.com/#org"
-   }
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "10:00",
+     "closes": "21:00"
+    }
+   ]
   },
   {
    "@type": [
@@ -71,7 +87,28 @@
    "@id": "https://dapoerdjoeang.com/#margonda",
    "parentOrganization": {
     "@id": "https://dapoerdjoeang.com/#org"
-   }
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Sunday"
+     ],
+     "opens": "11:00",
+     "closes": "22:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "11:00",
+     "closes": "23:00"
+    }
+   ]
   },
   {
    "@id": "https://dapoerdjoeang.com/menu/#menu",
@@ -806,6 +843,14 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "Jam berapa Dapoer Djoeang buka?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sukmajaya buka setiap hari 10.00–21.00. Margonda buka 11.00–22.00, dan Sabtu sampai 23.00."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Berapa harga makan di Dapoer Djoeang?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -1030,8 +1075,8 @@
       </div>
     </div>
     <div class="info">
-      <div><small>Margonda</small><b>Jl. Margonda Raya No. 488</b><span><a href="https://wa.me/6281918181814?text=Halo%20Dapoer%20Djoeang%20Margonda%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0819-1818-1814</a> · <a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
-      <div><small>Sukmajaya</small><b>Jl. Raya Bogor KM 34</b><span><a href="https://wa.me/6282311340262?text=Halo%20Dapoer%20Djoeang%20Sukmajaya%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0823-1134-0262</a> · <a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
+      <div><small>Margonda</small><b>Jl. Margonda Raya No. 488</b><span>Buka 11.00–22.00, Sabtu sampai 23.00. <a href="https://wa.me/6281918181814?text=Halo%20Dapoer%20Djoeang%20Margonda%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0819-1818-1814</a> · <a href="https://maps.app.goo.gl/woPY4B9geLFMtHn6A" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
+      <div><small>Sukmajaya</small><b>Jl. Raya Bogor KM 34</b><span>Buka setiap hari 10.00–21.00. <a href="https://wa.me/6282311340262?text=Halo%20Dapoer%20Djoeang%20Sukmajaya%2C%20saya%20mau%20reservasi%20tempat%20makan.%0ATanggal%20%26%20jam%3A%0AJumlah%20orang%3A" style="text-decoration:underline">WhatsApp 0823-1134-0262</a> · <a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener" style="text-decoration:underline">Google Maps</a></span></div>
       <div><small>Rombongan</small><b>Bukber &amp; acara</b><span><a href="/tempat-bukber-depok/" style="text-decoration:underline">Bukber di Depok</a> · <a href="/catering-pernikahan-depok/" style="text-decoration:underline">Catering pernikahan</a></span></div>
     </div>
   </div>
@@ -1046,6 +1091,7 @@
       </div>
     </div>
     <div class="faq">
+      <details><summary>Jam berapa Dapoer Djoeang buka?</summary><p>Sukmajaya buka setiap hari 10.00–21.00. Margonda buka 11.00–22.00, dan Sabtu sampai 23.00.</p></details>
       <details><summary>Berapa harga makan di Dapoer Djoeang?</summary><p>Paket nasi lengkap dengan lauk, sayur asem dan es teh mulai Rp35.000. Ayam goreng mulai Rp22.000.</p></details>
       <details><summary>Apakah harga sudah termasuk pajak?</summary><p>Belum. Harga di menu belum termasuk PB1 (pajak restoran).</p></details>
       <details><summary>Apakah menu di Margonda dan Sukmajaya sama?</summary><p>Ya. Menu dan harganya sama di kedua cabang.</p></details>
