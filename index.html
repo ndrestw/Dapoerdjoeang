@@ -21,71 +21,137 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://dapoerdjoeang.com/#org",
+   "name": "Dapoer Djoeang",
+   "url": "https://dapoerdjoeang.com/",
+   "logo": "https://dapoerdjoeang.com/assets/logo.webp",
+   "sameAs": [
+    "https://www.instagram.com/dapoerdjoeang/",
+    "https://www.tiktok.com/@dapoerdjoeang"
+   ],
+   "description": "Venue pendopo, catering dan restoran di Depok dengan dua cabang, Sukmajaya dan Margonda. Melayani paket pernikahan, lamaran dan sewa venue untuk 50–400 tamu.",
+   "areaServed": {
+    "@type": "City",
+    "name": "Depok"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://dapoerdjoeang.com/#website",
+   "name": "Dapoer Djoeang",
+   "url": "https://dapoerdjoeang.com/",
+   "inLanguage": "id",
+   "publisher": {
+    "@id": "https://dapoerdjoeang.com/#org"
+   }
+  },
+  {
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
+   "@id": "https://dapoerdjoeang.com/#sukmajaya",
+   "name": "Dapoer Djoeang Sukmajaya",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
+   },
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-sukmajaya/",
+   "image": "https://dapoerdjoeang.com/og-image.jpg",
+   "telephone": "+6282311340262",
+   "priceRange": "Rp6jt – Rp37,6jt",
+   "maximumAttendeeCapacity": 400,
+   "hasMap": "https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -6.3945616,
+    "longitude": 106.8646916
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Bogor KM 34, Sukmajaya",
+    "addressLocality": "Depok",
+    "addressRegion": "Jawa Barat",
+    "addressCountry": "ID"
+   },
+   "servesCuisine": "Indonesia",
+   "acceptsReservations": true,
+   "hasMenu": "https://dapoerdjoeang.com/menu/"
+  },
+  {
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
+   "@id": "https://dapoerdjoeang.com/#margonda",
+   "name": "Dapoer Djoeang Margonda",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
+   },
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-margonda/",
+   "image": "https://dapoerdjoeang.com/og-image.jpg",
+   "telephone": "+6281918181814",
+   "priceRange": "Rp6jt – Rp37,6jt",
+   "maximumAttendeeCapacity": 400,
+   "hasMap": "https://maps.app.goo.gl/woPY4B9geLFMtHn6A",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -6.3618772,
+    "longitude": 106.8337864
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Margonda Raya No. 488",
+    "addressLocality": "Depok",
+    "addressRegion": "Jawa Barat",
+    "addressCountry": "ID"
+   },
+   "servesCuisine": "Indonesia",
+   "acceptsReservations": true,
+   "hasMenu": "https://dapoerdjoeang.com/menu/"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://dapoerdjoeang.com/#faq",
+   "mainEntity": [
     {
-      "@type": "Organization",
-      "@id": "https://dapoerdjoeang.com/#org",
-      "name": "Dapoer Djoeang",
-      "url": "https://dapoerdjoeang.com/",
-      "logo": "https://dapoerdjoeang.com/assets/logo.webp",
-      "sameAs": ["https://www.instagram.com/dapoerdjoeang/", "https://www.tiktok.com/@dapoerdjoeang"]
+     "@type": "Question",
+     "name": "Berapa harga paket nikah murah di Depok di Dapoer Djoeang?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mulai Rp17,6jt nett untuk Resepsi Only (50 pax) dan Rp18,5jt nett untuk Akad Only (50 pax). Paket lengkap akad & resepsi 100 pax Rp37,6jt nett. Semua harga sudah termasuk pajak."
+     }
     },
     {
-      "@type": ["EventVenue", "LocalBusiness"],
-      "@id": "https://dapoerdjoeang.com/#sukmajaya",
-      "name": "Dapoer Djoeang Sukmajaya",
-      "parentOrganization": {"@id": "https://dapoerdjoeang.com/#org"},
-      "url": "https://dapoerdjoeang.com/gedung-pernikahan-sukmajaya/",
-      "image": "https://dapoerdjoeang.com/og-image.jpg",
-      "telephone": "+6282311340262",
-      "priceRange": "Rp6jt – Rp37,6jt",
-      "maximumAttendeeCapacity": 400,
-      "hasMap": "https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8",
-      "geo": {"@type": "GeoCoordinates", "latitude": -6.3945616, "longitude": 106.8646916},
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jl. Raya Bogor KM 34",
-        "addressLocality": "Sukmajaya, Depok",
-        "addressRegion": "Jawa Barat",
-        "addressCountry": "ID"
-      }
+     "@type": "Question",
+     "name": "Apa saja yang termasuk dalam paket nikah?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Venue pendopo, catering prasmanan, dekorasi, MUA & busana, foto & video, serta MC dan sound system."
+     }
     },
     {
-      "@type": ["EventVenue", "LocalBusiness"],
-      "@id": "https://dapoerdjoeang.com/#margonda",
-      "name": "Dapoer Djoeang Margonda",
-      "parentOrganization": {"@id": "https://dapoerdjoeang.com/#org"},
-      "url": "https://dapoerdjoeang.com/gedung-pernikahan-margonda/",
-      "image": "https://dapoerdjoeang.com/og-image.jpg",
-      "telephone": "+6281918181814",
-      "priceRange": "Rp6jt – Rp37,6jt",
-      "maximumAttendeeCapacity": 400,
-      "hasMap": "https://maps.app.goo.gl/woPY4B9geLFMtHn6A",
-      "geo": {"@type": "GeoCoordinates", "latitude": -6.3618772, "longitude": 106.8337864},
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jl. Margonda Raya No. 488",
-        "addressLocality": "Depok",
-        "addressRegion": "Jawa Barat",
-        "addressCountry": "ID"
-      }
+     "@type": "Question",
+     "name": "Ada pilihan nikah lebih hemat di Depok?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ada. Sewa pendopo saja mulai Rp3jt untuk hingga 150 pax, atau paket lamaran mulai Rp6jt nett."
+     }
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://dapoerdjoeang.com/#faq",
-      "mainEntity": [
-        {"@type": "Question", "name": "Berapa harga paket nikah murah di Depok di Dapoer Djoeang?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Mulai Rp17,6jt nett untuk Resepsi Only (50 pax) dan Rp18,5jt nett untuk Akad Only (50 pax). Paket lengkap akad & resepsi 100 pax Rp37,6jt nett. Semua harga sudah termasuk pajak."}},
-        {"@type": "Question", "name": "Apa saja yang termasuk dalam paket nikah?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Venue pendopo, catering prasmanan, dekorasi, MUA & busana, foto & video, serta MC dan sound system."}},
-        {"@type": "Question", "name": "Ada pilihan nikah lebih hemat di Depok?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Ada. Sewa pendopo saja mulai Rp3jt untuk hingga 150 pax, atau paket lamaran mulai Rp6jt nett."}},
-        {"@type": "Question", "name": "Di mana lokasi Dapoer Djoeang?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Dua cabang di Depok: Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488."}}
-      ]
+     "@type": "Question",
+     "name": "Di mana lokasi Dapoer Djoeang?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dua cabang di Depok: Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
 <meta name="theme-color" content="#EFEAE2">
@@ -373,7 +439,7 @@
 <body>
 
 <section class="buka">
-  <img src="/assets/p5-009.webp" fetchpriority="high" alt="Pengantin membuka tirai gazebo di tepi kolam Dapoer Djoeang">
+  <img src="/assets/p5-009.webp" width="1200" height="800" fetchpriority="high" alt="Pengantin membuka tirai gazebo di tepi kolam Dapoer Djoeang">
   <div class="judul">
     <h1>Paket nikah murah <em>di Depok</em></h1>
     <p>Mulai Rp17,6jt nett untuk 50 tamu</p>
@@ -383,7 +449,7 @@
 <header class="nav">
   <div class="bar">
     <button type="button" id="bukaMenu" aria-haspopup="dialog">Menu</button>
-    <a class="brand" href="/"><img src="/assets/logo.webp" alt="Logo Dapoer Djoeang"><span>Dapoer Djoeang</span></a>
+    <a class="brand" href="/"><img src="/assets/logo.webp" width="400" height="400" alt="Logo Dapoer Djoeang"><span>Dapoer Djoeang</span></a>
     <a class="cek" href="/kontak/">Cek tanggal</a>
   </div>
 </header>
@@ -406,13 +472,13 @@
   <div class="wrap undangan">
     <div>
       <p>Akad &amp; resepsi di pendopo bernuansa Jawa, mulai Rp17,6jt nett. Catering, dekorasi, MUA, dokumentasi dan MC dalam satu paket.</p>
-      <p>Untuk 50–400 tamu, di dua cabang: Sukmajaya dan Margonda. 100+ pasangan telah menikah di sini.</p>
+      <p>Untuk 50–400 tamu, di dua cabang: Sukmajaya dan Margonda. <a class="taut" href="/tentang-kami/">100+ pasangan</a> telah menikah di sini.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="https://wa.me/6281918181814">Konsultasi via WhatsApp</a>
         <a class="taut" href="#paket">Lihat Paket</a>
       </div>
     </div>
-    <figure><img src="/assets/p1-011.webp" loading="lazy" decoding="async" alt="Gazebo kayu di atas kolam, cabang Margonda"></figure>
+    <figure><img src="/assets/p1-011.webp" width="525" height="788" loading="lazy" decoding="async" alt="Gazebo kayu di atas kolam, cabang Margonda"></figure>
   </div>
 </section>
 
@@ -424,23 +490,24 @@
       <p><a class="taut" href="/paket-pernikahan-depok/">Bandingkan semua paket</a></p>
       <p><a class="taut" href="/paket-nikah-budget-depok/">Pilih sesuai budget</a></p>
       <p><a class="taut" href="/intimate-wedding-depok/">Paket intimate wedding 50 pax</a></p>
+      <p><a class="taut" href="/paket-wedding-depok/">Estimasi paket wedding 50–300 tamu</a></p>
     </div>
     <div>
       <details class="baris" open>
         <summary><h3>Akad &amp; Resepsi</h3><span class="harga">Rp37,6jt</span><span class="ket">100 pax, 5 jam acara. Paling lengkap.</span><span class="lihat"></span></summary>
-        <div class="rinci"><div><ul><li>Prasmanan A 100 pax</li><li>Dekorasi lengkap 4m, gate &amp; aisle</li><li>MUA, busana orang tua &amp; pagar ayu</li><li>Video cinematic &amp; 2 fotografer</li><li>MC, hiburan &amp; WO 3 orang</li></ul><p>All-inclusive nett. Harga normal Rp48,6jt, hemat Rp11jt.</p><p><a class="taut" href="https://wa.me/6281918181814">Booking Paket Lengkap</a></p></div><div class="foto"><img src="/assets/p5-005.webp" loading="lazy" decoding="async" alt="Dekorasi akad dan resepsi di pendopo"></div></div>
+        <div class="rinci"><div><ul><li>Prasmanan A 100 pax</li><li>Dekorasi lengkap 4m, gate &amp; aisle</li><li>MUA, busana orang tua &amp; pagar ayu</li><li>Video cinematic &amp; 2 fotografer</li><li>MC, hiburan &amp; WO 3 orang</li></ul><p>All-inclusive nett. Harga normal Rp48,6jt, hemat Rp11jt.</p><p><a class="taut" href="https://wa.me/6281918181814">Booking Paket Lengkap</a></p></div><div class="foto"><img src="/assets/p5-005.webp" width="373" height="457" loading="lazy" decoding="async" alt="Dekorasi akad dan resepsi di pendopo"></div></div>
       </details>
       <details class="baris">
         <summary><h3>Resepsi Only</h3><span class="harga">mulai Rp17,6jt</span><span class="ket">50 pax, 3 jam acara</span><span class="lihat"></span></summary>
-        <div class="rinci"><div><ul><li>Prasmanan A/B 50 pax</li><li>Dekorasi &amp; sofa pengantin</li><li>MUA &amp; baju resepsi</li><li>Foto, video &amp; album</li><li>MC, organ &amp; vokalis</li></ul><p>Basic Rp17,6jt nett (normal Rp26,5jt). Premium Rp28,5jt nett (normal Rp36,8jt).</p><p><a class="taut" href="https://wa.me/6281918181814">Tanya Paket Resepsi</a></p></div><div class="foto"><img src="/assets/p6-008.webp" loading="lazy" decoding="async" alt="Dekorasi aisle resepsi"></div></div>
+        <div class="rinci"><div><ul><li>Prasmanan A/B 50 pax</li><li>Dekorasi &amp; sofa pengantin</li><li>MUA &amp; baju resepsi</li><li>Foto, video &amp; album</li><li>MC, organ &amp; vokalis</li></ul><p>Basic Rp17,6jt nett (normal Rp26,5jt). Premium Rp28,5jt nett (normal Rp36,8jt).</p><p><a class="taut" href="https://wa.me/6281918181814">Tanya Paket Resepsi</a></p></div><div class="foto"><img src="/assets/p6-008.webp" width="615" height="410" loading="lazy" decoding="async" alt="Dekorasi aisle resepsi"></div></div>
       </details>
       <details class="baris">
         <summary><h3>Akad Only</h3><span class="harga">mulai Rp18,5jt</span><span class="ket">50 pax, 3 jam acara</span><span class="lihat"></span></summary>
-        <div class="rinci"><div><ul><li>Prasmanan A/B 50 pax</li><li>Dekorasi akad</li><li>MUA &amp; baju akad</li><li>Foto, video &amp; album</li><li>MC &amp; sound system</li></ul><p>Basic Rp18,5jt nett (normal Rp25,5jt). Premium Rp23,8jt nett (normal Rp30,8jt).</p><p><a class="taut" href="https://wa.me/6281918181814">Tanya Paket Akad</a></p></div><div class="foto"><img src="/assets/p5-003.webp" loading="lazy" decoding="async" alt="Prosesi akad nikah, paket nikah murah Depok"></div></div>
+        <div class="rinci"><div><ul><li>Prasmanan A/B 50 pax</li><li>Dekorasi akad</li><li>MUA &amp; baju akad</li><li>Foto, video &amp; album</li><li>MC &amp; sound system</li></ul><p>Basic Rp18,5jt nett (normal Rp25,5jt). Premium Rp23,8jt nett (normal Rp30,8jt).</p><p><a class="taut" href="https://wa.me/6281918181814">Tanya Paket Akad</a></p></div><div class="foto"><img src="/assets/p5-003.webp" width="615" height="410" loading="lazy" decoding="async" alt="Prosesi akad nikah, paket nikah murah Depok"></div></div>
       </details>
       <details class="baris">
         <summary><h3>Paket Lamaran</h3><span class="harga">mulai Rp6jt</span><span class="ket">30 &amp; 50 pax</span><span class="lihat"></span></summary>
-        <div class="rinci"><div><p>Prasmanan, dekorasi, ring box, lighting &amp; sound. Premium termasuk fotografer.</p><p><a class="taut" href="/paket-lamaran-depok/">Lihat Paket Lamaran</a></p></div><div class="foto"><img src="/assets/p1-005.webp" loading="lazy" decoding="async" alt="Pasangan di acara lamaran"></div></div>
+        <div class="rinci"><div><p>Prasmanan, dekorasi, ring box, lighting &amp; sound. Premium termasuk fotografer.</p><p><a class="taut" href="/paket-lamaran-depok/">Lihat Paket Lamaran</a></p></div><div class="foto"><img src="/assets/p1-005.webp" width="525" height="788" loading="lazy" decoding="async" alt="Pasangan di acara lamaran"></div></div>
       </details>
     </div>
   </div>
@@ -448,7 +515,7 @@
 
 <section>
   <div class="wrap tim">
-    <div class="foto"><img src="/assets/p5-007.webp" loading="lazy" decoding="async" alt="Pengantin di venue Dapoer Djoeang"></div>
+    <div class="foto"><img src="/assets/p5-007.webp" width="778" height="1017" loading="lazy" decoding="async" alt="Pengantin di venue Dapoer Djoeang"></div>
     <div>
       <h2>Tak perlu repot cari vendor satu per satu</h2>
       <p class="lead">Satu tim mengurus semuanya, dari persiapan sampai acara selesai.</p>
@@ -468,11 +535,11 @@
   <div class="wrap">
     <div class="head">
       <h2>Dua pendopo di Depok</h2>
-      <p class="lead">Butuh venue saja? Sewa pendopo 5 jam, sudah termasuk pajak. <a class="taut" href="/sewa-gedung-pernikahan-depok/">Detail sewa gedung</a> atau <a class="taut" href="/venue-pernikahan-depok/">tentang venue</a>.</p>
+      <p class="lead">Butuh venue saja? Sewa pendopo 5 jam, sudah termasuk pajak. <a class="taut" href="/sewa-gedung-pernikahan-depok/">Detail sewa gedung</a>, <a class="taut" href="/venue-pernikahan-depok/">tentang venue</a>, atau <a class="taut" href="/venue-wedding-cibubur/">venue dekat Cibubur</a>.</p>
     </div>
     <div class="venues">
       <div class="venue">
-        <div class="ph"><img src="/assets/p6-002.webp" loading="lazy" decoding="async" alt="Pendopo Dapoer Djoeang"></div>
+        <div class="ph"><img src="/assets/p6-002.webp" width="621" height="409" loading="lazy" decoding="async" alt="Pendopo Dapoer Djoeang"></div>
         <div class="body">
           <div class="eyebrow">Cabang</div>
           <h3>Sukmajaya</h3>
@@ -483,7 +550,7 @@
         </div>
       </div>
       <div class="venue">
-        <div class="ph"><img src="/assets/p1-011.webp" loading="lazy" decoding="async" alt="Gazebo di atas kolam"></div>
+        <div class="ph"><img src="/assets/p1-011.webp" width="525" height="788" loading="lazy" decoding="async" alt="Gazebo di atas kolam"></div>
         <div class="body">
           <div class="eyebrow">Cabang</div>
           <h3>Margonda</h3>
@@ -499,7 +566,7 @@
 </section>
 
 <section class="dapur" id="menu">
-  <div class="foto"><img src="/assets/menu-gurame.webp" loading="lazy" decoding="async" alt="Gurame goreng dari dapur Dapoer Djoeang"></div>
+  <div class="foto"><img src="/assets/menu-gurame.webp" width="1000" height="893" loading="lazy" decoding="async" alt="Gurame goreng dari dapur Dapoer Djoeang"></div>
   <div class="teks">
     <h2>Rasa rumahan untuk para tamu Anda</h2>
     <h3>Prasmanan A <span>+80k/pax</span></h3>
@@ -509,22 +576,23 @@
     <h3>Prasmanan C <span>+148k/pax</span></h3>
     <p>Empal suwir, gurame, bebek goreng matah, sop kimlo, mie goreng, lemon tea + 2 stall</p>
     <p class="stal">Tambah gubukan favorit, min. 100 porsi per item, mulai Rp1,3jt: Soto Betawi, Kambing Guling, Sate Padang, Mie Kocok Bandung, Bakwan Malang, Pempek Palembang, Roti Jala Kare, Zuppa Soup, Dimsum, Siomay, Es Teler, Es Cendol, Poffertjes, Kebab. <a href="/catering-pernikahan-depok/">Detail catering</a></p>
+    <p class="stal">Untuk acara lain: <a href="/tempat-bukber-depok/">buka bersama</a> atau <a href="/tempat-halal-bihalal-depok/">halal bihalal</a>.</p>
   </div>
 </section>
 
 <section id="galeri">
   <div class="wrap head">
     <h2>Momen dari 100+ pasangan</h2>
-    <div class="tautan"><a class="taut" href="/galeri/">Lihat Galeri</a><a class="taut" href="https://www.instagram.com/dapoerdjoeang/" target="_blank" rel="noopener">Instagram</a><a class="taut" href="https://www.tiktok.com/@dapoerdjoeang" target="_blank" rel="noopener">TikTok</a></div>
+    <div class="tautan"><a class="taut" href="/galeri/">Lihat Galeri</a><a class="taut" href="/testimoni/">Testimoni</a><a class="taut" href="https://www.instagram.com/dapoerdjoeang/" target="_blank" rel="noopener">Instagram</a><a class="taut" href="https://www.tiktok.com/@dapoerdjoeang" target="_blank" rel="noopener">TikTok</a></div>
   </div>
   <div class="geser" tabindex="0" role="region" aria-label="Foto pernikahan, geser ke samping">
-    <img src="/assets/p6-009.webp" loading="lazy" decoding="async" alt="Pengantin adat Jawa">
-    <img src="/assets/p6-004.webp" loading="lazy" decoding="async" alt="Pengantin di taman">
-    <img src="/assets/p1-008.webp" loading="lazy" decoding="async" alt="Pasangan di pelaminan">
-    <img src="/assets/p10-000.webp" loading="lazy" decoding="async" alt="Dekorasi meja akad">
-    <img src="/assets/p6-003.webp" loading="lazy" decoding="async" alt="Pasangan di depan pendopo">
-    <img src="/assets/p5-006.webp" loading="lazy" decoding="async" alt="Make up pengantin">
-    <img src="/assets/p1-010.webp" loading="lazy" decoding="async" alt="Pasangan saat matahari terbenam">
+    <img src="/assets/p6-009.webp" width="463" height="615" loading="lazy" decoding="async" alt="Pengantin adat Jawa">
+    <img src="/assets/p6-004.webp" width="615" height="410" loading="lazy" decoding="async" alt="Pengantin di taman">
+    <img src="/assets/p1-008.webp" width="768" height="1152" loading="lazy" decoding="async" alt="Pasangan di pelaminan">
+    <img src="/assets/p10-000.webp" width="648" height="447" loading="lazy" decoding="async" alt="Dekorasi meja akad">
+    <img src="/assets/p6-003.webp" width="615" height="410" loading="lazy" decoding="async" alt="Pasangan di depan pendopo">
+    <img src="/assets/p5-006.webp" width="615" height="423" loading="lazy" decoding="async" alt="Make up pengantin">
+    <img src="/assets/p1-010.webp" width="497" height="328" loading="lazy" decoding="async" alt="Pasangan saat matahari terbenam">
   </div>
 </section>
 
@@ -543,7 +611,7 @@
 
 <section class="rapat" id="faq">
   <div class="wrap">
-    <div class="head"><h2>Nikah murah di Depok</h2></div>
+    <div class="head"><h2>Nikah murah di Depok</h2><a class="taut" href="/faq/">Semua pertanyaan</a></div>
     <div class="faq">
       <details><summary>Berapa harga paket nikah murah di Depok?</summary><p>Mulai Rp17,6jt nett (Resepsi Only, 50 pax) dan Rp18,5jt nett (Akad Only, 50 pax). Paket lengkap 100 pax Rp37,6jt nett. Sudah termasuk pajak.</p></details>
       <details><summary>Apa saja yang termasuk dalam paket?</summary><p>Venue pendopo, catering prasmanan, dekorasi, MUA &amp; busana, foto &amp; video, MC dan sound system.</p></details>
@@ -556,7 +624,7 @@
 <section class="cta">
   <div class="wrap">
     <div class="cta-box">
-      <div class="bg"><img src="/assets/p5-004.webp" loading="lazy" decoding="async" alt=""></div>
+      <div class="bg"><img src="/assets/p5-004.webp" width="615" height="410" loading="lazy" decoding="async" alt=""></div>
       <div class="shade"></div>
       <div class="in">
         <div class="eyebrow">Tanggal favorit cepat penuh</div>
@@ -575,7 +643,7 @@
   <div class="wrap">
     <div class="top">
       <div>
-        <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="/assets/logo.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
+        <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="/assets/logo.webp" width="400" height="400" loading="lazy" decoding="async" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
         <p>Paket nikah murah di Depok: venue, catering &amp; dekorasi.</p>
       </div>
       <div><h5><a href="/gedung-pernikahan-sukmajaya/">Lokasi Sukmajaya</a></h5><ul><li>Jl. Raya Bogor KM 34</li><li>Sukmajaya, Depok</li><li>0823-1134-0262</li><li><a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>

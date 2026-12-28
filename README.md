@@ -11,6 +11,8 @@ Landing page paket pernikahan Dapoer Djoeang (Sukmajaya & Margonda, Depok).
 - `assets/` — logo dan foto dari katalog All Inclusive Package 2026. File `.jpg`/`.png` adalah aslinya; `.webp` adalah versi terkompres yang dipakai halaman.
 - `og-image.jpg`, `favicon*.png`, `apple-touch-icon.png` — gambar preview saat link dibagikan dan ikon tab.
 - `robots.txt`, `sitemap.xml` — untuk Google. Perbarui `<lastmod>` di sitemap setiap kali konten berubah.
+- `llms.txt` — ringkasan harga, cabang dan halaman untuk asisten AI. **Ubah juga di sini kalau harga berubah**, begitu pula `offers` di JSON-LD halaman paket.
+- `167910a66cea2009256cb97c8905033e.txt` — kunci IndexNow, untuk memberi tahu Bing saat halaman berubah. Jangan dihapus.
 - `CNAME` — domain custom untuk GitHub Pages. Jangan dihapus.
 - `preview.jpg` — tangkapan layar satu halaman penuh (lebar 1200px).
 

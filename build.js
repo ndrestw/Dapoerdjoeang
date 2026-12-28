@@ -22,6 +22,16 @@ function include(src, depth = 0) {
   });
 }
 
+// Reads width and height from a WebP header, so the browser can reserve space.
+function webpSize(file) {
+  const b = fs.readFileSync(path.join(dir, file));
+  const type = b.toString('ascii', 12, 16);
+  if (type === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+  if (type === 'VP8L') { const n = b.readUInt32LE(21); return [(n & 0x3fff) + 1, ((n >> 14) & 0x3fff) + 1]; }
+  if (type === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1];
+  throw new Error(`Unknown WebP type in ${file}`);
+}
+
 function images(html, isHome) {
   const seen = new Set();
   let heroDone = false;
@@ -40,7 +50,8 @@ function images(html, isHome) {
       attrs = ' fetchpriority="high"';
       heroDone = true;
     }
-    return `<img src="${file}"${attrs}`;
+    const [w, h] = webpSize(file);
+    return `<img src="${file}" width="${w}" height="${h}"${attrs}`;
   });
 }
 

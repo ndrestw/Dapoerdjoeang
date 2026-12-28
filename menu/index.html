@@ -20,9 +20,12 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Restaurant",
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
    "name": "Dapoer Djoeang Sukmajaya",
-   "url": "https://dapoerdjoeang.com/menu/",
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-sukmajaya/",
    "image": "https://dapoerdjoeang.com/assets/menu-gurame.jpg",
    "telephone": "+6282311340262",
    "servesCuisine": "Indonesia",
@@ -37,12 +40,19 @@
    },
    "hasMenu": {
     "@id": "https://dapoerdjoeang.com/menu/#menu"
+   },
+   "@id": "https://dapoerdjoeang.com/#sukmajaya",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
    }
   },
   {
-   "@type": "Restaurant",
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
    "name": "Dapoer Djoeang Margonda",
-   "url": "https://dapoerdjoeang.com/menu/",
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-margonda/",
    "image": "https://dapoerdjoeang.com/assets/menu-gurame.jpg",
    "telephone": "+6281918181814",
    "servesCuisine": "Indonesia",
@@ -57,6 +67,10 @@
    },
    "hasMenu": {
     "@id": "https://dapoerdjoeang.com/menu/#menu"
+   },
+   "@id": "https://dapoerdjoeang.com/#margonda",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
    }
   },
   {
@@ -1060,7 +1074,7 @@
 <header class="nav">
   <div class="bar">
     <button type="button" id="bukaMenu" aria-haspopup="dialog">Menu</button>
-    <a class="brand" href="/"><img src="/assets/logo.webp" alt="Logo Dapoer Djoeang"><span>Dapoer Djoeang</span></a>
+    <a class="brand" href="/"><img src="/assets/logo.webp" width="400" height="400" alt="Logo Dapoer Djoeang"><span>Dapoer Djoeang</span></a>
     <a class="cek" href="/kontak/">Cek tanggal</a>
   </div>
 </header>
@@ -1096,7 +1110,7 @@
         <div><b>Rp77rb</b><span>Gurame mulai</span></div>
       </div>
     </div>
-    <div class="hero-img"><img src="/assets/menu-gurame.webp" fetchpriority="high" alt="Gurame terbang kremes Dapoer Djoeang Depok"></div>
+    <div class="hero-img"><img src="/assets/menu-gurame.webp" width="1000" height="893" fetchpriority="high" alt="Gurame terbang kremes Dapoer Djoeang Depok"></div>
   </div>
 </section>
 
@@ -1110,9 +1124,9 @@
       <p class="lead">Per September 2026, belum termasuk PB1. Harga dapat berubah.</p>
     </div>
     <div class="mph">
-      <figure><img src="/assets/menu-sop-iga.webp" loading="lazy" decoding="async" alt="Sop iga Dapoer Djoeang"><figcaption>Sop Iga</figcaption></figure>
-      <figure><img src="/assets/menu-karedok.webp" loading="lazy" decoding="async" alt="Karedok pelangi Dapoer Djoeang"><figcaption>Karedok Pelangi</figcaption></figure>
-      <figure><img src="/assets/menu-mendoan.webp" loading="lazy" decoding="async" alt="Tempe mendoan Dapoer Djoeang"><figcaption>Tempe Mendoan</figcaption></figure>
+      <figure><img src="/assets/menu-sop-iga.webp" width="800" height="1234" loading="lazy" decoding="async" alt="Sop iga Dapoer Djoeang"><figcaption>Sop Iga</figcaption></figure>
+      <figure><img src="/assets/menu-karedok.webp" width="800" height="529" loading="lazy" decoding="async" alt="Karedok pelangi Dapoer Djoeang"><figcaption>Karedok Pelangi</figcaption></figure>
+      <figure><img src="/assets/menu-mendoan.webp" width="800" height="1144" loading="lazy" decoding="async" alt="Tempe mendoan Dapoer Djoeang"><figcaption>Tempe Mendoan</figcaption></figure>
     </div>
     <div class="mn">
       <section>
@@ -1276,7 +1290,7 @@
   <div class="wrap">
     <div class="top">
       <div>
-        <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="/assets/logo.webp" loading="lazy" decoding="async" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
+        <div class="brand"><div class="logo" style="width:52px;height:52px"><img src="/assets/logo.webp" width="400" height="400" loading="lazy" decoding="async" alt="" style="object-fit:contain"></div><div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div></div>
         <p>Paket nikah murah di Depok: venue, catering &amp; dekorasi.</p>
       </div>
       <div><h5><a href="/gedung-pernikahan-sukmajaya/">Lokasi Sukmajaya</a></h5><ul><li>Jl. Raya Bogor KM 34</li><li>Sukmajaya, Depok</li><li>0823-1134-0262</li><li><a href="https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8" target="_blank" rel="noopener">Google Maps →</a></li></ul></div>
