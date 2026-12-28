@@ -16,4 +16,4 @@ Landing page paket pernikahan Dapoer Djoeang (Sukmajaya & Margonda, Depok).
 
 Menambah foto baru: simpan di `assets/`, buat versi `.webp`-nya, rujuk sebagai `{{nama}}` di template, lalu jalankan `node build.js`.
 
-Font: Playfair Display (judul) dan Montserrat (teks), dari Google Fonts.
+Font: Montserrat, dari Google Fonts. `home.css` hanya dipakai di Beranda.
