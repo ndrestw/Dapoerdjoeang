@@ -10,8 +10,8 @@ const fs = require('fs');
 const path = require('path');
 
 const dir = __dirname;
-const HOME_EAGER = new Set(['logo', 'p5-007', 'p1-008', 'p5-009', 'flower']);
-const HOME_HERO = 'p5-007';
+const HOME_EAGER = new Set(['logo', 'p5-009']);
+const HOME_HERO = 'p5-009';
 
 function include(src, depth = 0) {
   if (depth > 5) throw new Error('Partials nested too deep');

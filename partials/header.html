@@ -1,18 +1,21 @@
 <header class="nav">
-  <div class="wrap">
-    <a class="brand" href="/">
-      <div class="logo"><img src="{{logo}}" alt="Logo Dapoer Djoeang"></div>
-      <div><b>Dapoer Djoeang</b><small>Venue &amp; Catering · Depok</small></div>
-    </a>
-    <nav class="menu">
-      <a href="/paket-pernikahan-depok/">Harga Paket</a>
-      <a href="/venue-pernikahan-depok/">Venue</a>
-      <a href="/catering-pernikahan-depok/">Catering</a>
-      <a href="/paket-lamaran-depok/">Lamaran</a>
-      <a href="/sewa-gedung-pernikahan-depok/">Sewa Gedung</a>
-      <a href="/galeri/">Galeri</a>
-      <a href="/kontak/">Kontak</a>
-    </nav>
-    <a class="btn btn-primary" href="https://wa.me/6281918181814"><span>Cek Tanggal<span class="hide-sm"> Tersedia</span></span></a>
+  <div class="bar">
+    <button type="button" id="bukaMenu" aria-haspopup="dialog">Menu</button>
+    <a class="brand" href="/"><img src="{{logo}}" alt="Logo Dapoer Djoeang"><span>Dapoer Djoeang</span></a>
+    <a class="cek" href="/kontak/">Cek tanggal</a>
   </div>
 </header>
+<dialog class="laci" id="laci" aria-label="Menu">
+  <nav>
+    <button type="button" id="tutupMenu">Tutup</button>
+    <a href="/paket-pernikahan-depok/">Harga Paket</a>
+    <a href="/venue-pernikahan-depok/">Venue</a>
+    <a href="/catering-pernikahan-depok/">Catering</a>
+    <a href="/menu/">Restoran</a>
+    <a href="/galeri/">Galeri</a>
+    <a class="kecil jeda" href="/paket-lamaran-depok/">Lamaran</a>
+    <a class="kecil" href="/sewa-gedung-pernikahan-depok/">Sewa Gedung</a>
+    <a class="kecil" href="/tempat-bukber-depok/">Buka bersama</a>
+    <a class="kecil" href="/kontak/">Kontak</a>
+  </nav>
+</dialog>
