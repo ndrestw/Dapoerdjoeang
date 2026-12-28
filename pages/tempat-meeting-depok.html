@@ -40,6 +40,11 @@
    "@type": "CafeOrCoffeeShop",
    "name": "Kopi Djoe",
    "url": "https://dapoerdjoeang.com/tempat-meeting-depok/",
+   "image": [
+    "https://dapoerdjoeang.com/assets/kopidjoe-ruang.jpg",
+    "https://dapoerdjoeang.com/assets/kopidjoe-meja.jpg",
+    "https://dapoerdjoeang.com/assets/kopidjoe-kafe.jpg"
+   ],
    "telephone": "+6281918181814",
    "address": {
     "@type": "PostalAddress",
@@ -218,6 +223,12 @@
 }
 </script>
 {{> head}}
+<style>
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:56px}
+  .duo img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover}
+  .duo figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+  @media(max-width:640px){.duo{grid-template-columns:1fr;margin-top:40px}}
+</style>
 </head>
 <body>
 
@@ -239,7 +250,7 @@
         <div><b>Rp35rb</b><span>Paket nasi mulai, per orang</span></div>
       </div>
     </div>
-    <div class="hero-img"><img src="{{p6-002}}" alt="Pendopo Dapoer Djoeang, tempat acara kantor di Depok"></div>
+    <div class="hero-img"><img src="{{kopidjoe-ruang}}" alt="Ruang ber-AC dengan meja panjang untuk meeting di Kopi Djoe, Margonda Depok"></div>
   </div>
 </section>
 
@@ -255,6 +266,10 @@
       <div><small>Rapat</small><b>Ruang meeting Kopi Djoe</b><span>Lantai 2 M District, Margonda. Satu gedung dengan restoran kami. <a href="https://www.instagram.com/kopidjoe/" target="_blank" rel="noopener" style="text-decoration:underline">Instagram</a></span></div>
       <div><small>Makan bersama</small><b>Meja di restoran</b><span>Makan siang atau malam satu tim, di kedua cabang.</span></div>
       <div><small>Acara besar</small><b>Pendopo, hingga 400 orang</b><span>Syukuran, perpisahan atau <a href="/tempat-halal-bihalal-depok/" style="text-decoration:underline">gathering</a>.</span></div>
+    </div>
+    <div class="duo">
+      <figure><img src="{{kopidjoe-meja}}" alt="Meja panjang untuk rapat tim di Kopi Djoe, Margonda Depok"><figcaption>Meja panjang untuk rapat tim</figcaption></figure>
+      <figure><img src="{{kopidjoe-kafe}}" alt="Area kafe Kopi Djoe di M District, Margonda Depok"><figcaption>Area kafe Kopi Djoe</figcaption></figure>
     </div>
   </div>
 </section>
