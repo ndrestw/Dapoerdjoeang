@@ -12,6 +12,8 @@ const path = require('path');
 const dir = __dirname;
 const HOME_EAGER = new Set(['logo', 'p5-009']);
 const HOME_HERO = 'p5-009';
+// Pages about the Sukmajaya branch: their floating WhatsApp button goes to that branch.
+const SUKMAJAYA_PAGES = new Set(['gedung-pernikahan-sukmajaya.html', 'venue-wedding-cibubur.html']);
 
 function include(src, depth = 0) {
   if (depth > 5) throw new Error('Partials nested too deep');
@@ -58,6 +60,7 @@ function images(html, isHome) {
 function build(srcFile, outFile, isHome) {
   let html = include(fs.readFileSync(path.join(dir, srcFile), 'utf8').replace(/\r\n/g, '\n'));
   html = images(html, isHome);
+  if (SUKMAJAYA_PAGES.has(path.basename(srcFile))) html = html.replace('class="wa" href="https://wa.me/6281918181814"', 'class="wa" href="https://wa.me/6282311340262"');
   if (/\{\{[^}]+\}\}/.test(html)) throw new Error(`${srcFile}: placeholder left unreplaced`);
   const json = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (json) JSON.parse(json[1]); // throws if the schema is broken
