@@ -41,10 +41,18 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Di mana tempat nikah Dapoer Djoeang di Depok?",
+     "name": "Venue wedding apa yang pas untuk 100 tamu di Depok?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Dua lokasi: Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488, Depok."
+      "text": "Untuk terima beres, paket akad dan resepsi Dapoer Djoeang Rp37,6jt nett untuk 100 tamu, 5 jam, sudah dengan venue, catering, dekorasi, MUA, foto-video dan MC. Kalau hanya butuh tempat, pendopo Sukmajaya Rp3jt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Di mana venue wedding Dapoer Djoeang di Depok?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488, Depok."
      }
     },
     {
@@ -60,7 +68,7 @@
      "name": "Venue-nya indoor atau outdoor?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Semi outdoor. Sukmajaya berupa pendopo kayu di tengah taman, Margonda area beratap di M District."
+      "text": "Semi outdoor. Sukmajaya berupa pendopo kayu di tengah taman, Margonda area beratap di M District. Keduanya beratap."
      }
     },
     {
@@ -68,7 +76,7 @@
      "name": "Jam berapa acara bisa diadakan?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Slot pagi 10.00–15.00 atau slot malam 16.00–21.00. Tambahan waktu Rp1jt/jam."
+      "text": "Slot pagi 10.00–15.00 atau malam 16.00–21.00. Tambahan waktu Rp1jt/jam."
      }
     },
     {
@@ -96,11 +104,120 @@
      }
     }
    ]
+  },
+  {
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
+   "@id": "https://dapoerdjoeang.com/#sukmajaya",
+   "name": "Dapoer Djoeang Sukmajaya",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
+   },
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-sukmajaya/",
+   "image": "https://dapoerdjoeang.com/assets/p6-002.webp",
+   "telephone": "+6282311340262",
+   "priceRange": "Rp6jt – Rp37,6jt",
+   "maximumAttendeeCapacity": 400,
+   "hasMap": "https://maps.app.goo.gl/4BErnMjEXNYQ7Fxr8",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -6.3945616,
+    "longitude": 106.8646916
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Bogor KM 34, Sukmajaya",
+    "addressLocality": "Depok",
+    "addressRegion": "Jawa Barat",
+    "addressCountry": "ID"
+   },
+   "servesCuisine": "Indonesia",
+   "acceptsReservations": true,
+   "hasMenu": "https://dapoerdjoeang.com/menu/",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "10:00",
+     "closes": "21:00"
+    }
+   ]
+  },
+  {
+   "@type": [
+    "EventVenue",
+    "Restaurant"
+   ],
+   "@id": "https://dapoerdjoeang.com/#margonda",
+   "name": "Dapoer Djoeang Margonda",
+   "parentOrganization": {
+    "@id": "https://dapoerdjoeang.com/#org"
+   },
+   "url": "https://dapoerdjoeang.com/gedung-pernikahan-margonda/",
+   "image": "https://dapoerdjoeang.com/assets/margonda-acara.jpg",
+   "telephone": "+6281918181814",
+   "priceRange": "Rp6jt – Rp37,6jt",
+   "maximumAttendeeCapacity": 400,
+   "hasMap": "https://maps.app.goo.gl/woPY4B9geLFMtHn6A",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -6.3618772,
+    "longitude": 106.8337864
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Margonda Raya No. 488",
+    "addressLocality": "Depok",
+    "addressRegion": "Jawa Barat",
+    "addressCountry": "ID"
+   },
+   "servesCuisine": "Indonesia",
+   "acceptsReservations": true,
+   "hasMenu": "https://dapoerdjoeang.com/menu/",
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Sunday"
+     ],
+     "opens": "11:00",
+     "closes": "22:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "11:00",
+     "closes": "23:00"
+    }
+   ]
   }
  ]
 }
 </script>
 {{> head}}
+<style>
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
+  .duo img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;margin-bottom:18px}
+  .duo b{display:block;font-weight:500;font-size:18px}
+  .duo figcaption{font-size:15px;color:var(--muted)}
+  .duo figcaption b{color:var(--ink,inherit);margin-bottom:4px}
+  @media(max-width:640px){.duo{grid-template-columns:1fr;gap:32px}}
+</style>
 </head>
 <body>
 
@@ -140,6 +257,10 @@
       <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1-4.5 3-5"/></svg></div><h3>50–400 tamu</h3><p>Pas untuk intimate wedding maupun resepsi besar. Untuk acara privat, hubungi WhatsApp.</p></div>
       <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0zM12 3v4M8 5v2M16 5v2"/></svg></div><h3>Catering di tempat</h3><p>Dapur sendiri. <a href="/catering-pernikahan-depok/" style="text-decoration:underline">Lihat menu prasmanan</a>.</p></div>
     </div>
+    <div class="duo" style="margin-top:clamp(32px,5vw,56px)">
+      <figure><img src="{{pelaminan-pendopo}}" alt="Pelaminan di pendopo kayu Dapoer Djoeang Sukmajaya, venue wedding Depok"><figcaption><b>Pendopo Sukmajaya</b>Pelaminan di dalam pendopo kayu.</figcaption></figure>
+      <figure><img src="{{margonda-malam}}" alt="Area beratap Dapoer Djoeang Margonda pada malam hari"><figcaption><b>Area Margonda</b>Suasana malam di M District.</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -165,15 +286,47 @@
       </div>
       <p class="lead">Venue dan dapur di satu tempat. Sewa venue saja, atau ambil paket wedding lengkap.</p>
     </div>
-    <div class="info">
-      <div><small>Sewa Sukmajaya</small><b>Mulai Rp3jt</b><span>Hingga 150 pax. Acara privat, hubungi WhatsApp.</span></div>
-      <div><small>Sewa Margonda</small><b>Mulai Rp5jt</b><span>Hingga 150 pax. Acara privat, hubungi WhatsApp.</span></div>
-      <div><small>Paket wedding</small><b>Mulai Rp17,6jt</b><span>50 pax, sudah dengan catering dan dekorasi. <a href="/paket-pernikahan-depok/" style="text-decoration:underline">Lihat paket</a>.</span></div>
+    <div class="cmp-wrap">
+      <table class="cmp muat">
+        <thead><tr><th>Perbandingan</th><th>Sukmajaya</th><th>Margonda</th></tr></thead>
+        <tbody>
+          <tr><th>Tempat</th><td>Pendopo kayu Jawa di tengah taman</td><td>Area beratap di M District</td></tr>
+          <tr><th>Kapasitas</th><td>50–400 tamu</td><td>50–400 tamu</td></tr>
+          <tr><th>Sewa 5 jam</th><td>Rp3jt</td><td>Rp5jt</td></tr>
+          <tr><th>Paket wedding</th><td>Mulai Rp17,6jt</td><td>Mulai Rp17,6jt</td></tr>
+          <tr><th>Pas untuk</th><td>Akad dan tema adat Jawa</td><td>Resepsi sore atau malam</td></tr>
+        </tbody>
+      </table>
     </div>
+    <p class="note">Harga sewa untuk hingga 150 tamu, sudah termasuk pajak, dan venue tetap buka untuk umum. Untuk acara privat, hubungi WhatsApp. <a href="/sewa-gedung-pernikahan-depok/" style="text-decoration:underline">Lihat ketentuan sewa</a>.</p>
   </div>
 </section>
 
 <section class="pk">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Biaya 2027</div>
+        <h2>Biaya venue wedding<br>menurut jumlah tamu</h2>
+      </div>
+      <p class="lead">Paket sudah dengan venue, catering, dekorasi, MUA, foto-video dan MC.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp muat">
+        <thead><tr><th>Tamu</th><th>Sewa saja</th><th>Paket resepsi</th><th>Akad &amp; resepsi</th></tr></thead>
+        <tbody>
+          <tr><th>50</th><td>Rp3jt</td><td>Rp17,6jt</td><td>–</td></tr>
+          <tr><th>100</th><td>Rp3jt</td><td>±Rp21,6jt</td><td>Rp37,6jt</td></tr>
+          <tr><th>150</th><td>Rp3jt</td><td>±Rp25,6jt</td><td>±Rp41,6jt</td></tr>
+          <tr><th>200–400</th><td colspan="3"><a href="/paket-nikah-200-pax-depok/" style="text-decoration:underline">Lihat paket 200–400 tamu</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Sewa saja di Sukmajaya. Resepsi 3 jam, akad &amp; resepsi 5 jam. Tanda ± adalah estimasi dari tambahan catering Rp80rb per tamu. <a href="/paket-pernikahan-depok/" style="text-decoration:underline">Lihat isi paket</a>.</p>
+  </div>
+</section>
+
+<section>
   <div class="wrap">
     <div class="head">
       <div>
@@ -189,7 +342,7 @@
   </div>
 </section>
 
-<section>
+<section class="pk">
   <div class="wrap">
     <div class="head">
       <div>
@@ -198,10 +351,11 @@
       </div>
     </div>
     <div class="faq">
-      <details><summary>Di mana lokasinya?</summary><p>Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488, Depok.</p></details>
-      <details><summary>Berapa kapasitasnya?</summary><p>50 hingga 400 pax. Hingga 150 pax venue tetap buka untuk umum. Untuk acara privat, hubungi WhatsApp.</p></details>
-      <details><summary>Indoor atau outdoor?</summary><p>Semi outdoor. Sukmajaya berupa pendopo kayu di tengah taman, Margonda area beratap di M District.</p></details>
-      <details><summary>Jam berapa acaranya?</summary><p>Slot pagi 10.00–15.00 atau malam 16.00–21.00. Tambahan waktu Rp1jt/jam.</p></details>
+      <details><summary>Venue wedding apa yang pas untuk 100 tamu di Depok?</summary><p>Untuk terima beres, paket akad dan resepsi Dapoer Djoeang Rp37,6jt nett untuk 100 tamu, 5 jam, sudah dengan venue, catering, dekorasi, MUA, foto-video dan MC. Kalau hanya butuh tempat, pendopo Sukmajaya Rp3jt.</p></details>
+      <details><summary>Di mana venue wedding Dapoer Djoeang di Depok?</summary><p>Jl. Raya Bogor KM 34, Sukmajaya, dan Jl. Margonda Raya No. 488, Depok.</p></details>
+      <details><summary>Berapa kapasitas venue?</summary><p>50 hingga 400 pax. Hingga 150 pax venue tetap buka untuk umum. Untuk acara privat, hubungi WhatsApp.</p></details>
+      <details><summary>Venue-nya indoor atau outdoor?</summary><p>Semi outdoor. Sukmajaya berupa pendopo kayu di tengah taman, Margonda area beratap di M District. Keduanya beratap.</p></details>
+      <details><summary>Jam berapa acara bisa diadakan?</summary><p>Slot pagi 10.00–15.00 atau malam 16.00–21.00. Tambahan waktu Rp1jt/jam.</p></details>
       <details><summary>Berapa harga sewa venue wedding di Depok?</summary><p>Di Sukmajaya Rp3jt dan di Margonda Rp5jt untuk hingga 150 pax, 5 jam. Untuk acara privat, hubungi WhatsApp. Lihat <a href="/sewa-gedung-pernikahan-depok/" style="text-decoration:underline">detail sewa</a>.</p></details>
       <details><summary>Apakah restoran ini bisa untuk akad dan resepsi?</summary><p>Bisa. Tersedia paket <a href="/paket-akad-nikah-depok/" style="text-decoration:underline">akad</a> mulai Rp18,5jt, <a href="/paket-resepsi-pernikahan-depok/" style="text-decoration:underline">resepsi</a> mulai Rp17,6jt, atau keduanya untuk 100 pax Rp37,6jt nett.</p></details>
       <details><summary>Cocok untuk wedding outdoor di Depok?</summary><p>Cocok kalau Anda ingin suasana outdoor yang tetap teduh. Di Sukmajaya acara berlangsung di pendopo dengan taman di sekelilingnya, di Margonda di area beratap M District.</p></details>
