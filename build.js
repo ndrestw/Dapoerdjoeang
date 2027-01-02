@@ -1,6 +1,7 @@
 // Builds the site's HTML.
 //   source-template.html      -> index.html
 //   pages/<slug>.html         -> <slug>/index.html
+//   pages/404.html            -> 404.html (shown for unknown addresses)
 // In templates:
 //   {{> name}}   inserts partials/name.html (or partials/name if it has an extension)
 //   {{name}}     in an <img src> becomes /assets/name.webp
@@ -73,6 +74,6 @@ build('source-template.html', 'index.html', true);
 const pagesDir = path.join(dir, 'pages');
 if (fs.existsSync(pagesDir)) {
   for (const f of fs.readdirSync(pagesDir).filter(f => f.endsWith('.html'))) {
-    build(path.join('pages', f), path.join(f.replace(/\.html$/, ''), 'index.html'), false);
+    build(path.join('pages', f), f === '404.html' ? '404.html' : path.join(f.replace(/\.html$/, ''), 'index.html'), false);
   }
 }
